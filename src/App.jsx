@@ -84,7 +84,7 @@ function App() {
       {/* Call To Action */}
       <div className="z-10 mt-4 mb-16 text-center w-full px-4">
         <a 
-          href="https://wa.me/972533903940?text=%D7%94%D7%99%D7%99%21%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%96%D7%9E%D7%99%D7%9F%20%D7%9B%D7%A8%D7%98%D7%99%D7%A1%20VIP%20%D7%9C%D7%91%D7%A8%D7%99%D7%9B%D7%AA%20%D7%95%D7%99%D7%98%D7%95%D7%A8%D7%99%20%F0%9F%A6%A9"
+          href="https://wa.me/972533903940?text=היי! אשמח להזמין כרטיס VIP לבריכת ויטורי"
           target="_blank"
           rel="noopener noreferrer"
           className="animate-pulse-ring inline-flex items-center justify-center gap-3 bg-whatsapp-green hover:bg-whatsapp-green-dark text-white font-bold text-lg md:text-2xl px-6 md:px-10 py-5 md:py-6 rounded-full transition-all shadow-xl hover:shadow-2xl w-full md:w-auto"
