@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Rubik", sans-serif;
+  
+  --color-pool-blue: #0ea5e9;
+  --color-pool-blue-light: #7dd3fc;
+  --color-flamingo-pink: #ec4899;
+  --color-flamingo-pink-light: #f472b6;
+  --color-sandy-cream: #fef08a;
+  --color-sandy-cream-light: #fef9c3;
+  --color-whatsapp-green: #25D366;
+  --color-whatsapp-green-dark: #128C7E;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-sandy-cream-light);
+    color: #1e293b;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom floating animation */
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(5deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+@keyframes float-reverse {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(-5deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: float-reverse 5s ease-in-out infinite;
+}
+
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2s infinite;
+}
+
+/* Ticket Cutout Effect */
+.ticket-edge {
+  position: relative;
+}
+
+.ticket-edge::before,
+.ticket-edge::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 30px;
+  height: 30px;
+  background-color: var(--color-sandy-cream-light);
+  border-radius: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+.ticket-edge::before {
+  right: -15px;
+  box-shadow: inset 2px 0 3px rgba(0,0,0,0.05);
+}
+
+.ticket-edge::after {
+  left: -15px;
+  box-shadow: inset -2px 0 3px rgba(0,0,0,0.05);
+}
